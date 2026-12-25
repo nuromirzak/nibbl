@@ -10,8 +10,8 @@
     "preview": "tsx scripts/preview.ts"
   },
   "devDependencies": {
-    "tsx": "^4.19.0",
-    "typescript": "^7.0.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
     "vitest": "^4.1.12"
   }
 }
